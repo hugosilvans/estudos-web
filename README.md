@@ -12,17 +12,9 @@ Repositório de estudos e projetos de programação web.
 | [nexus-games-ecommerce](projetos/nexus-games-ecommerce/) | Projeto Nexus Games E-commerce |
 | [projeto-crud](projetos/crud/) | Projeto de CRUD |
 
-## Como navegar
-
-Cada pasta reúne uma atividade ou projeto. Consulte seus arquivos e eventuais instruções locais para identificar como executar cada exemplo.
-
 ## Contexto
 
 Este repositório reúne minha prática acadêmica em desenvolvimento web. Os projetos estão em pastas separadas para facilitar a consulta.
-
-## Licença
-
-Consulte o arquivo [LICENSE](LICENSE).
 
 ## Estrutura e versionamento
 
